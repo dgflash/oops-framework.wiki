@@ -11,6 +11,8 @@ Oops Framework 致力于提供一个拥有游戏开发常用技术的框架，�
 - 拥有稳定可靠的框架技术
 - 对新人极为友好，操作简单且易于上手
 
+### https://gitee.com/dgflash/oops-framework/wikis/pages[中文文档]
+
 ### 交流QQ群
 - 798575969（1群-满）
 - 621415300（2群-满）
