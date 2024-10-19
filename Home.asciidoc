@@ -1,11 +1,5 @@
-![输入图片说明](https://foruda.gitee.com/images/1724943109003294846/4b4d1ba8_548477.png)
-
 ### 概览
 Oops Framework 是一款基于 Cocos Creator 3.x 开发的游戏框架。自 2021 年 7 月开源起，它始终与 Cocos Creator 3.x 的各个版本保持同步更新。与此同时，该框架也在持续迭代版本，不断提升稳定性与易用性。
-
-- <a href="https://forum.cocos.org/t/topic/116503" target="_blank">开源社区公告</a>
-- <a href="https://gitee.com/dgflash/oops-plugin-framework" target="_blank">开源框架项目</a>
-- <a href="https://gitee.com/dgflash/oops-framework" target="_blank">开源教程项目</a>
 
 ### 设计理念
 Oops Framework 致力于提供一个拥有游戏开发常用技术的框架，从而提高开发效率、降低开发门槛、专注于内容设计、促进技术共享和交流。
@@ -16,12 +10,6 @@ Oops Framework 致力于提供一个拥有游戏开发常用技术的框架，�
 - 提供教学项目以及不同类型的解决方案项目
 - 拥有稳定可靠的框架技术
 - 对新人极为友好，操作简单且易于上手
-
-### 官方推荐
-<a href="https://mp.weixin.qq.com/s/FfkKn1jLxfDCd6sMaDAT-A" target="_blank">Cocos 官方推荐框架</a>
-<a href="https://mp.weixin.qq.com/s/WTLBMjv0uoA4XPneLcjC-w" target="_blank">Cocos 官方2022年TOP10的插件工具</a>
-<a href="https://mp.weixin.qq.com/s/MzP-6P6uiddm3ckrISvmkg" target="_blank">Cocos Creator 3.x 优秀开源框架</a>
-<a href="https://www.bilibili.com/video/BV1B9pFejEko/?vd_source=2ecab277f9fb79c5e11c909bf0affd34" target="_blank">Cocos Creator 3.x 优秀开源框架盘点</a>
 
 ### 交流QQ群
 - 798575969（1群-满）
